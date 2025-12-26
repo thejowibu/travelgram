@@ -1,0 +1,26 @@
+.main-footer {
+    padding: 24px 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    margin-right: 16px;
+}
+
+/* Responsivo do Footer */
+@media (min-width: 1024px) {
+    .footer-content {
+        flex-direction: row;
+        align-items: center;
+    }
+}

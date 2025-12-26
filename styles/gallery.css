@@ -1,0 +1,28 @@
+.gallery-section {
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 coluna */
+    gap: 16px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Responsivo da Galeria */
+@media (min-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr); /* Desktop: 3 colunas */
+        gap: 24px;
+    }
+    
+    .gallery-item img {
+        height: 350px;
+    }
+}

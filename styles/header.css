@@ -1,0 +1,57 @@
+.main-header {
+    background-color: var(--bg-white);
+    padding: 16px 0;
+    margin-bottom: 32px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 24px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links {
+    display: none; /* Escondido no Mobile */
+}
+
+.btn-search {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-avatar img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Responsivo do Header */
+@media (min-width: 1024px) {
+    .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 32px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: var(--text-primary);
+        font-weight: 500;
+    }
+    
+    .nav-links a:hover {
+        color: var(--brand-color);
+    }
+}

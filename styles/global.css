@@ -1,0 +1,32 @@
+:root {
+    --brand-color: #EF5F4C;
+    --text-primary: #313131;
+    --text-secondary: #6C6C6C;
+    --surface-color: #F5F5F5;
+    --bg-white: #FFFFFF;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--surface-color);
+    font-family: var(--font-family);
+    color: var(--text-primary);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Container padrão reutilizável */
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}

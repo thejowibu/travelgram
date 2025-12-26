@@ -1,0 +1,8 @@
+/* Importando as configurações globais (Variáveis, Reset, Fontes) */
+@import url('global.css');
+
+/* Importando os componentes da página */
+@import url('header.css');
+@import url('profile.css');
+@import url('gallery.css');
+@import url('footer.css');
